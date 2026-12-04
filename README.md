@@ -2,7 +2,7 @@
 
 Clients Windows et Android pour accéder à votre serveur Frigate NVR.
 
-Ce dépôt public rassemble les versions compilées, les téléchargements et les notes de version. Les projets sources sont conservés séparément dans des dépôts privés.
+Ce dépôt public rassemble les versions compilées, les téléchargements et les notes de version. Le code source reste privé et n’est pas publié dans ce dépôt.
 
 ## Téléchargements
 
@@ -33,9 +33,16 @@ Pour mettre à jour une installation existante, installez la nouvelle version pa
 
 ## Mises à jour
 
-Pour le moment, les mises à jour se téléchargent manuellement depuis les releases.
+Les mises à jour intégrées sont disponibles à partir de **Windows 0.5.1** et **Android 0.5.6-preview**.
 
-Un système de mise à jour intégré est prévu. Sa disponibilité sera annoncée dans les notes de version de chaque plateforme.
+Installez une première fois l’une de ces versions (ou une version plus récente) depuis les releases pour activer ce mécanisme. Les versions antérieures doivent être mises à jour manuellement.
+
+- L’application vérifie les mises à jour au démarrage, puis toutes les quatre heures tant qu’elle reste ouverte. Une recherche manuelle est disponible dans les préférences.
+- Lorsqu’une version est disponible, vous pouvez la télécharger, puis lancer son installation. Le manifeste signé et l’empreinte du fichier sont contrôlés avant l’installation.
+- **Windows** : l’application se ferme et ouvre l’installateur. Depuis une version portable, cette opération installe la version Windows classique ; elle ne remplace pas automatiquement le dossier portable.
+- **Android** : le système demande la confirmation d’installation. Il peut aussi demander d’autoriser Frigate Mobile à installer ses mises à jour.
+
+Windows et Android utilisent des canaux distincts. Les APK Android sont toujours proposés en préversion.
 
 ## Prérequis
 
